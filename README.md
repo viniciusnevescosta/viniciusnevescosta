@@ -1,8 +1,4 @@
-I am currently developing my skills in software engineering and data science, with a focus on applying strong technical foundations to practical problems.
-
-## Current Focus
-
-- Software engineering and systems development
+I am currently developing my skills in software engineering, with a focus on applying strong technical foundations to practical problems.
 
 ## Education
 
